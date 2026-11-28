@@ -27,6 +27,8 @@ const REMOVED_SEED_ENTRY_IDS = new Set([
   'seed-rosa-2026-11-10-10:00-34',
   'seed-blau-2026-10-30-09:00-84',
   'seed-rosa-2026-12-02-13:00-26',
+  'seed-rosa-2026-12-10-09:00-29',
+  'seed-rosa-2026-12-10-13:00-30',
 ])
 
 const people: Record<PersonId, { label: string; accent: string }> = {
