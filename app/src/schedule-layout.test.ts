@@ -36,6 +36,7 @@ test('uses the exact lecture names for known seeded dates and times', () => {
     assert.equal(resolveSeedEntryTitle('2026-10-19', '08:30', '12:00'), 'GL K. Intelligenz')
     assert.equal(resolveSeedEntryTitle('2026-10-21', '09:30', '12:00'), 'GL M. Lernverfahren')
     assert.equal(resolveSeedEntryTitle('2026-10-22', '13:00', '16:00'), 'IT-Sicherheit')
+    assert.equal(resolveSeedEntryTitle('2026-12-01', '09:00', '12:00'), 'IT-Sicherheit')
     assert.equal(resolveSeedEntryTitle('2026-12-16', '08:30', '09:30'), 'GL K. Intelligenz')
     assert.equal(resolveSeedEntryTitle('2026-12-16', '09:30', '10:30'), 'GL M. Lernverfahren')
 })

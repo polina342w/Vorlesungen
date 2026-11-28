@@ -20,6 +20,7 @@ const knownSeedTitles = new Map<string, string>([
     ['2026-11-23 08:30 12:00', 'GL K. Intelligenz'],
     ['2026-11-25 09:30 12:00', 'GL M. Lernverfahren'],
     ['2026-11-30 08:30 12:00', 'GL K. Intelligenz'],
+    ['2026-12-01 09:00 12:00', 'IT-Sicherheit'],
     ['2026-12-02 09:30 12:00', 'GL M. Lernverfahren'],
     ['2026-12-02 13:00 16:00', 'IT-Sicherheit'],
     ['2026-12-07 08:30 12:00', 'GL K. Intelligenz'],
