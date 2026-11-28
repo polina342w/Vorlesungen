@@ -54,7 +54,7 @@ test('adds the relationship review block every Monday up to the last seeded week
         generated.map((entry) => entry.weekKey),
         ['2026-10-12', '2026-10-19', '2026-10-26'],
     )
-    assert.equal(generated[0].title, 'Retrospektive Beziehung')
+    assert.equal(generated[0].title, 'Retrospektive ')
     assert.equal(generated[0].start, '16:00')
     assert.equal(generated[0].end, '17:00')
     assert.equal(generated[0].person, 'neutral')

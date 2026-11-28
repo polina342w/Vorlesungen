@@ -303,7 +303,9 @@ function mergeWithSeedEntries(storedEntries: ScheduleEntry[], seededEntries: Sch
       return
     }
 
-    mergedEntries.set(entry.id, entry)
+    mergedEntries.set(entry.id, entry.id.startsWith('relationship-')
+      ? { ...entry, title: 'Retrospektive ' }
+      : entry)
   })
 
   return [...mergedEntries.values()]

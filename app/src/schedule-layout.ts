@@ -121,7 +121,7 @@ export function buildRecurringRelationshipEntries<T extends { weekKey: string }>
             id: `relationship-${weekKey}`,
             weekKey,
             dayIndex: 0,
-            title: 'Retrospektive Beziehung',
+            title: 'Retrospektive ',
             person: 'neutral',
             start: '16:00',
             end: '17:00',
