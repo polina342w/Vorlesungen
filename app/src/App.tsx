@@ -29,6 +29,12 @@ const REMOVED_SEED_ENTRY_IDS = new Set([
   'seed-rosa-2026-12-02-13:00-26',
   'seed-rosa-2026-12-10-09:00-29',
   'seed-rosa-2026-12-10-13:00-30',
+  'seed-blau-2026-12-01-09:00-85',
+  'seed-blau-2026-12-01-09:00-65',
+  'seed-blau-2026-12-08-09:00-92',
+  'seed-blau-2026-12-08-09:00-72',
+  'seed-blau-2026-12-08-13:00-93',
+  'seed-blau-2026-12-08-13:00-73',
 ])
 
 const people: Record<PersonId, { label: string; accent: string }> = {
@@ -164,6 +170,7 @@ const blueSeedSlots = [
   { date: '2026-12-16', start: '11:00', end: '13:00', title: 'Form. Sp+Autom. 1+2' },
   { date: '2026-12-17', start: '11:00', end: '13:00', title: 'GL des SWE' },
   { date: '2026-10-30', start: '09:00', end: '18:00', title: 'Weg' },
+  { date: '2026-11-30', start: '13:00', end: '16:00', title: 'GL von DB-Systemen' },
 ]
 
 const currentWeekSeedSlots: Array<{
