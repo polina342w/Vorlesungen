@@ -77,6 +77,7 @@ const rosaSeedSlots = [
   { date: '2026-12-09', start: '09:30', end: '12:00' },
   { date: '2026-12-10', start: '09:00', end: '12:00' },
   { date: '2026-12-10', start: '13:00', end: '16:00' },
+  { date: '2026-12-15', start: '07:30', end: '08:30', title: 'Moodle down' },
   { date: '2026-12-15', start: '13:00', end: '15:00' },
   { date: '2026-12-16', start: '08:30', end: '10:30' },
   { date: '2026-11-04', start: '13:00', end: '16:00' },
